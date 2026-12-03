@@ -11,7 +11,7 @@
 
 
 const CONFIG = {
-  launchDate: "2026-11-30T12:00:00+05:30",
+  launchDate: "2027-1-1T00:00:01+04:00",
 
   quotes: [
   "Curiosity is a better starting point than certainty.",
